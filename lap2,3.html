@@ -1,0 +1,100 @@
+    <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>задание 3</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            padding: 10px;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+            width: 100%;
+        }
+        
+        .block {
+            border: 1px solid black;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .row1 .block {
+            width: 50%;
+        }
+        
+        .row2 .block {
+            width: 16.666%;
+        }
+        
+        .row3 .flex-2 {
+            width: 28.57%;
+            border: 1px solid black;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .row3 .flex-1 {
+            width: 14.285%;
+            border: 1px solid black;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .bg1 { background-color: rgba(60, 17, 216, 0.712); }
+        .bg2 { background-color: rgb(49, 40, 15); }
+        .bg3 { background-color: rgb(65, 192, 181); }
+        .bg4 { background-color: rgb(183, 224, 33); }
+        .bg5 { background-color: rgb(45, 126, 38); }
+        .bg6 { background-color: rgb(32, 245, 4); }
+        .bg7 { background-color: rgb(159, 35, 241); }
+        .bg8 { background-color: rgb(36, 240, 9); }
+        .bg9 { background-color: rgb(106, 133, 77); }
+        .bg10 { background-color: rgb(162, 210, 226); }
+        .bg11 { background-color: rgb(219, 173, 230); }
+        .bg12 { background-color: rgb(17, 76, 95); }
+        
+        .white-text { color: white; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row row1">
+            <div class="block bg1 white-text">Первый</div>
+            <div class="block bg2 white-text">Второй</div>
+        </div>
+
+        <div class="row row2">
+            <div class="block bg3">Первый</div>
+            <div class="block bg4 white-text">Второй</div>
+            <div class="block bg5 white-text">Третий</div>
+            <div class="block bg6">Четвертый</div>
+            <div class="block bg7">Пятый</div>
+            <div class="block bg8">Шестой</div>
+        </div>
+
+        <div class="row row3">
+            <div class="flex-2 bg9 white-text">Первый</div>
+            <div class="flex-2 bg10">Второй</div>
+            <div class="flex-1 bg11">Первый</div>
+            <div class="flex-1 bg12 white-text">Второй</div>
+            <div class="flex-1 bg5 white-text">Третий</div>
+        </div>
+    </div>
+</body>
+</html>
